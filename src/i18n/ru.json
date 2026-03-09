@@ -1,0 +1,23 @@
+{
+  "Navbar": {
+    "title": "SoroSave",
+    "groups": "Группы",
+    "dashboard": "Дашборд",
+    "connect": "Подключить кошелек",
+    "disconnect": "Отключить"
+  },
+  "Dashboard": {
+    "welcome": "С возвращением",
+    "total_saved": "Всего сохранено",
+    "active_groups": "Активные группы",
+    "upcoming_payout": "Ближайшая выплата"
+  },
+  "Groups": {
+    "list_title": "Сберегательные группы",
+    "create_button": "Создать новую группу",
+    "join_button": "Вступить в группу",
+    "status_forming": "Формирование",
+    "status_active": "Активна",
+    "status_completed": "Завершена"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Navbar": {
+    "title": "SoroSave",
+    "groups": "Groups",
+    "dashboard": "Dashboard",
+    "connect": "Connect Wallet",
+    "disconnect": "Disconnect"
+  },
+  "Dashboard": {
+    "welcome": "Welcome back",
+    "total_saved": "Total Saved",
+    "active_groups": "Active Groups",
+    "upcoming_payout": "Upcoming Payout"
+  },
+  "Groups": {
+    "list_title": "Savings Groups",
+    "create_button": "Create New Group",
+    "join_button": "Join Group",
+    "status_forming": "Forming",
+    "status_active": "Active",
+    "status_completed": "Completed"
+  }
+}
